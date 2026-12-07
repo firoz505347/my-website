@@ -1,10 +1,12 @@
-/* স্টোরের প্রোডাক্ট এখান থেকে বদলান। দাম ফাঁকা ("") রাখলে "দাম জানতে মেসেজ করুন" দেখাবে।
-   এগুলো নমুনা, আপনার আসল প্রোডাক্ট দিয়ে বদলে নিন। */
+/* স্টোরের প্রোডাক্ট এখান থেকে বদলান। price এ সংখ্যা (টাকা) দিন, 0 দিলে "দাম জানতে মেসেজ করুন" দেখাবে।
+   নিচেরগুলো নমুনা, আপনার আসল সার্ভিস ও দাম দিয়ে বদলে নিন। */
 window.PRODUCTS = [
-  {name:"Facebook Ads শুরুর গাইড (PDF)", cat:"গাইড", desc:"নতুনদের জন্য ধাপে ধাপে Meta Ads সেটআপের গাইড।", price:""},
-  {name:"Ad Creative টেমপ্লেট প্যাক", cat:"টেমপ্লেট", desc:"বিজ্ঞাপনের ছবি বানানোর রেডি এডিটেবল টেমপ্লেট।", price:""},
-  {name:"Page Post ডিজাইন প্যাক", cat:"টেমপ্লেট", desc:"পেজের পোস্ট ও কভারের জন্য রেডি ডিজাইন।", price:""},
-  {name:"WhatsApp সেলস রিপ্লাই স্ক্রিপ্ট", cat:"স্ক্রিপ্ট", desc:"বিজ্ঞাপন থেকে আসা মেসেজের রিপ্লাই স্ক্রিপ্ট।", price:""},
-  {name:"Ads রিপোর্ট শিট (Excel)", cat:"টুল", desc:"খরচ ও রেজাল্ট হিসাব রাখার রেডি স্প্রেডশিট।", price:""},
-  {name:"বিজ্ঞাপনের কপি আইডিয়া ব্যাংক", cat:"গাইড", desc:"বাংলা বিজ্ঞাপনের কপি লেখার আইডিয়া ও উদাহরণ।", price:""}
+  {name:"Facebook Page Promote", cat:"Facebook", desc:"সঠিক অডিয়েন্সের কাছে পেজ পৌঁছে Like ও Follow বাড়ানো।", price:0},
+  {name:"Page Post Boost", cat:"Facebook", desc:"ভালো পোস্ট বুস্ট করে রিচ ও এনগেজমেন্ট বাড়ানো।", price:0},
+  {name:"Message Campaign", cat:"Facebook", desc:"বিজ্ঞাপন থেকে ইনবক্স ও WhatsApp-এ মেসেজ আনা।", price:0},
+  {name:"Sales Campaign", cat:"Facebook", desc:"অর্ডার আনার জন্য টার্গেট করা বিজ্ঞাপন ক্যাম্পেইন।", price:0},
+  {name:"Instagram Ads", cat:"Instagram", desc:"Feed, Reels ও Stories-এ ব্র্যান্ডের বিজ্ঞাপন।", price:0},
+  {name:"Business Page সেটআপ", cat:"Page Setup", desc:"বিজ্ঞাপনের আগে পেজ গুছিয়ে দেওয়া।", price:0},
+  {name:"Ad Creative ডিজাইন", cat:"Design", desc:"চোখে পড়ার মতো বিজ্ঞাপনের ছবি ও ব্যানার।", price:0},
+  {name:"Facebook Ads শুরুর গাইড", cat:"Guide", desc:"নতুনদের জন্য ধাপে ধাপে Meta Ads গাইড (PDF)।", price:0}
 ];
